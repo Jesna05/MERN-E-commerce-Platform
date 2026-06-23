@@ -1,0 +1,86 @@
+body{
+  margin:0;
+  padding:0;
+  font-family:'Poppins',sans-serif;
+  background:#fff8fb;
+}
+
+/* NAVBAR */
+
+.navbar{
+  background:rgba(255,255,255,0.95)!important;
+  backdrop-filter:blur(15px);
+  box-shadow:0 4px 20px rgba(0,0,0,0.08);
+}
+
+.nav-link{
+  color:#333 !important;
+  font-weight:500;
+  margin-left:15px;
+}
+
+.nav-link:hover{
+  color:#d977a9 !important;
+}
+
+.navbar-brand{
+  color:#d977a9 !important;
+}
+
+/* PRODUCT CARD */
+
+.product-card{
+  border:none;
+  border-radius:20px;
+  overflow:hidden;
+  transition:.4s;
+  background:white;
+}
+
+.product-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.product-img{
+  height:280px;
+  object-fit:cover;
+}
+
+.price{
+  color:#d977a9;
+  font-size:24px;
+  font-weight:700;
+}
+
+.primary-btn{
+  background:#d977a9;
+  color:white;
+  border:none;
+  border-radius:30px;
+  padding:10px 20px;
+}
+
+.primary-btn:hover{
+  background:#c65d92;
+}
+
+/* LOGIN */
+
+
+
+
+
+/* CART */
+
+.cart-item{
+  border:none;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.bill-card{
+  border:none;
+  border-radius:20px;
+  background:white;
+}
